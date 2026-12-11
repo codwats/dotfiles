@@ -1,4 +1,4 @@
-return { -- Autoformat
+return {
   "stevearc/conform.nvim",
   enabled = true,
   event = { "BufWritePre" },
@@ -13,20 +13,28 @@ return { -- Autoformat
       desc = "[L]SP [F]ormat file",
     },
   },
-  opts = {
-    notify_on_error = true,
-    formatters_by_ft = {
+  opts = function(_, opts)
+    opts.notify_on_error = true
+    opts.formatters_by_ft = {
       lua = { "stylua" },
       javascript = { "biome" },
-      sh = { "shfmt" },
-      jsx = { "biome" },
+      typescript = { "biome" },
+      javascriptreact = { "biome" },
+      typescriptreact = { "biome" },
       css = { "biome" },
       html = { "biome" },
-      -- Conform can also run multiple formatters sequentially
-      -- python = { "isort", "black" },
-      --
-      -- You can use 'stop_after_first' to run the first available formatter from the list
-      -- javascript = { "prettierd", "prettier", stop_after_first = true },
-    },
-  },
+      sh = { "shfmt" },
+      markdown = { "prettier" },
+    }
+    opts.formatters = opts.formatters or {}
+    opts.formatters.biome = {
+      command = "biome",
+      args = { "format", "--stdin-file-path", "$FILENAME", "--formatter-enabled=true" },
+      stdin = true,
+      condition = function()
+        return true
+      end,
+    }
+    return opts
+  end,
 }

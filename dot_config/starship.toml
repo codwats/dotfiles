@@ -1,6 +1,6 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
-command_timeout = 1500  # ms (try 1000–3000)
+command_timeout = 1700  # ms (try 1000–3000)
 format = """
 $username\
 $directory\
@@ -23,6 +23,8 @@ $python\
 $time\n  \
 [󱞪](fg:iris) \
 """
+
+
 
 palette = "rose-pine"
 
@@ -79,7 +81,7 @@ time_format = "%I:%M%P"
 use_12hr = true
 
 [username]
-disabled = false
+disabled = true
 format = "[](fg:overlay)[ 󰧱 $user ]($style)[](fg:overlay) "
 show_always = true
 style_root = "bg:overlay fg:iris"

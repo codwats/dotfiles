@@ -1,0 +1,18 @@
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = codwats
+	email = 8029587+codwats@users.noreply.github.com
+[credential]
+	helper = manager-core
+	helper = 
+	helper = /usr/local/share/gcm-core/git-credential-manager
+[init]
+	defaultBranch = master
+[core]
+	excludesfile = /Users/codywatson/.gitignore_global
+[credential "https://dev.azure.com"]
+	useHttpPath = true

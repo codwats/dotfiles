@@ -19,7 +19,7 @@ return {
           ["<C-\\>"] = "actions.select_vsplit",
           ["<C-enter>"] = "actions.select_split", -- this is used to navigate left
           ["<C-t>"] = "actions.select_tab",
-          ["<C-p>"] = "actions.preview",
+          ["<C-o>"] = "actions.preview",
           ["<C-c>"] = "actions.close",
           ["<C-r>"] = "actions.refresh",
           ["-"] = "actions.parent",

@@ -1,0 +1,5 @@
+. "$HOME/.cargo/env"
+
+# Web Awesome Pro npm token (stored in Keychain: security add-generic-password -a "$USER" -s WEBAWESOME_NPM_TOKEN -w)
+export WEBAWESOME_NPM_TOKEN="$(security find-generic-password -a "$USER" -s WEBAWESOME_NPM_TOKEN -w 2>/dev/null)"
+export PATH="$HOME/.local/bin:$PATH"

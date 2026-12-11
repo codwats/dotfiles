@@ -1,0 +1,4 @@
+config:
+  MD013: false # line length
+  MD022: false # blank lines around headings
+  MD032: false # blank lines around lists
