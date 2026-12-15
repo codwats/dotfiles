@@ -136,6 +136,8 @@ cask "git-credential-manager"
 cask "google-chrome"
 # Free and open-source media player
 cask "iina"
+# Open-source AirDrop alternative
+cask "localsend"
 # Break time reminder app
 cask "lookaway"
 # Tiling window manager
